@@ -26,7 +26,7 @@ job-auto search --platform upwork --keywords "python developer"
 job-auto search --platform upwork --keywords "web development" --remote-only
 
 # Submit a proposal
-job-auto apply --platform upwork --job-url <url> --cover-letter auto
+job-auto apply --platform upwork --job-id <job_id> --cover-letter auto
 ```
 
 ## Configuration
