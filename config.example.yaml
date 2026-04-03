@@ -1,0 +1,52 @@
+# Job Automation Configuration
+# Copy this file to config.yaml and fill in your details.
+
+profile:
+  name: "Your Name"
+  title: "Full Stack Developer"
+  email: "your.email@example.com"
+  phone: "+852-XXXX-XXXX"
+  location: "Hong Kong"
+  bio: |
+    Experienced developer with expertise in web development,
+    automation, and cloud technologies.
+  skills:
+    - Python
+    - JavaScript
+    - React
+    - Node.js
+    - AWS
+  experience_years: 5
+  hourly_rate_usd: 50
+  resume_file: "resume.pdf"
+
+preferences:
+  # Accepted job types
+  job_types:
+    - remote
+    - onsite
+
+  # Locations where on-site work is accepted
+  onsite_locations:
+    - "Hong Kong"
+
+  # Keywords to search for
+  search_keywords:
+    - "python developer"
+    - "web development"
+    - "full stack"
+    - "automation"
+
+  # Minimum budget filter (USD)
+  min_budget_usd: 100
+
+  # Maximum number of proposals to send per day
+  max_daily_applications: 10
+
+platforms:
+  upwork:
+    # Upwork API credentials (https://www.upwork.com/developer/keys/apply)
+    client_id: ""
+    client_secret: ""
+    # Optional: access token if already authenticated
+    access_token: ""
